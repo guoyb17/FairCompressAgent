@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "faircompressagent"
+version = "0.3.1"
+description = "A tool-calling CLI and bounded experiments for fairness-aware model compression"
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.14"
+authors = [{name = "Yuanbo Guo", email = "yguo6@nd.edu"}]
+dependencies = [
+    "numpy>=2.0,<3",
+    "smolagents[openai]==1.26.0",
+    "openai>=2,<3",
+    "pydantic>=2.10,<3",
+    "rich>=13.9,<15",
+]
+
+[project.optional-dependencies]
+evaluation = ["pillow>=11,<13", "torch==2.9.0", "torchvision==0.24.0"]
+dev = ["pytest>=8,<10"]
+experiments = ["pillow>=11,<13", "torch==2.9.0", "torchvision==0.24.0", "backpack-for-pytorch==1.7.1", "optuna==4.9.0", "python-dotenv==1.2.3", "matplotlib>=3.10,<4"]
+
+[project.scripts]
+fca = "faircompressagent.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/faircompressagent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,91 @@
+# Manuscript repositories.
+/paper/
+/paper_draft/
+
+# Generated documentation and local reports.
+/docs/
+
+# Local notes, data, and generated runs.
+/notes/
+/tmp/
+/temp/
+/runs/
+/data/
+/datasets/
+/checkpoints/
+/outputs/
+/artifacts/
+/logs/
+/local/
+/.local/
+
+# Environment files and machine-specific configuration.
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+*.local
+*.local.*
+/configs/experiment.json
+/configs/supplement-max-provider.json
+
+# Local editor and assistant state.
+.vscode/
+.idea/
+/.codex/
+/.agents/
+/.claude/
+*.code-workspace
+
+# Python environments and caches.
+.venv/
+.venv-*/
+.experiment-venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.ipynb_checkpoints/
+.python-version
+
+# Package builds and test output.
+/build/
+/dist/
+/htmlcov/
+.coverage
+.coverage.*
+/coverage.xml
+*.cover
+
+# Credentials and model checkpoints.
+*.pem
+*.key
+*.p12
+*.pfx
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.safetensors
+
+# Scratch files and operating-system metadata.
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

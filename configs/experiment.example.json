@@ -1,0 +1,6 @@
+{
+  "dataset_dir": "../data/fitzpatrick17k",
+  "checkpoint": "../checkpoints/fitzpatrick17k-pre-trained-vgg11.pth.tar",
+  "output_dir": "../runs/experiment-20260912",
+  "env_file": "../.env"
+}

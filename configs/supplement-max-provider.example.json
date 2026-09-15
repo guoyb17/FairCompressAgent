@@ -1,0 +1,13 @@
+{
+  "dataset_dir": "../data/fitzpatrick17k",
+  "checkpoint": "../checkpoints/fitzpatrick17k-pre-trained-vgg11.pth.tar",
+  "output_dir": "../runs/supplement-max-provider-20260912",
+  "env_file": "../.env",
+  "source_run": "../runs/experiment-20260912",
+  "llm": {
+    "temperature": 0.2,
+    "reasoning_effort": "max",
+    "max_completion_tokens": 65536,
+    "timeout_seconds": 1800
+  }
+}
